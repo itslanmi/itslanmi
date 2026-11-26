@@ -14,7 +14,24 @@
     "source": "the owner's profile README ('a passionate Software Developer with a keen focus on AI solutions')",
     "as_of": "2026-11-27"
   },
-  "tags": [["AI solutions", "lx"], ["machine learning", "x"], ["neural networks", "bd"], ["Python", "li"]],
+  "tags": [
+    [
+      "AI solutions",
+      "lx"
+    ],
+    [
+      "machine learning",
+      "x"
+    ],
+    [
+      "neural networks",
+      "bd"
+    ],
+    [
+      "Python",
+      "li"
+    ]
+  ],
   "whoami_line": "4 years of building AI solutions: machine learning, deep learning, neural networks.",
   "now": [
     "Learning: neural networks",
@@ -23,12 +40,50 @@
   ],
   "now_source": "the owner's profile README, 'What I'm Working On'",
   "links": {
-    "source": "the owner's own profiles. An empty url hides that badge: fill x and youtube in, then rebuild.",
-    "linkedin": {"label": "LinkedIn", "handle": "", "url": "https://www.linkedin.com/in/itslanmi/"},
-    "x": {"label": "X", "handle": "", "url": ""},
-    "youtube": {"label": "YouTube", "handle": "", "url": ""}
+    "source": "the owner's own profiles",
+    "linkedin": {
+      "label": "LinkedIn",
+      "handle": "in/itslanmi",
+      "url": "https://www.linkedin.com/in/itslanmi/"
+    },
+    "x": {
+      "label": "X",
+      "handle": "@itslanmi",
+      "url": "https://x.com/itslanmi"
+    },
+    "youtube": {
+      "label": "YouTube",
+      "handle": "@itslanmi",
+      "url": "https://www.youtube.com/@itslanmi"
+    },
+    "instagram": {
+      "label": "Instagram",
+      "handle": "@itslanmi",
+      "url": "https://www.instagram.com/itslanmi/"
+    }
   },
-  "badges": [["linkedin", "li", "lx"], ["x", "x", "x"], ["youtube", "yt", "yt"]],
+  "badges": [
+    [
+      "linkedin",
+      "li",
+      "lx"
+    ],
+    [
+      "x",
+      "x",
+      "x"
+    ],
+    [
+      "youtube",
+      "yt",
+      "yt"
+    ],
+    [
+      "instagram",
+      "ig",
+      "bd"
+    ]
+  ],
   "apps_source": "the owner's public repos on github.com/itslanmi, read 27 Nov 2026. Descriptions of the last two are written from the repo name and language: the owner should confirm them.",
   "apps": [
     {
@@ -36,8 +91,23 @@
       "name": "Battleships",
       "line": "The classic Battleships board game, with multiplayer.",
       "status": "Java",
-      "chips": [["Java", "lx"], ["LibGDX", "x"], ["Multiplayer", "bd"]],
-      "fact": ["path"],
+      "chips": [
+        [
+          "Java",
+          "lx"
+        ],
+        [
+          "LibGDX",
+          "x"
+        ],
+        [
+          "Multiplayer",
+          "bd"
+        ]
+      ],
+      "fact": [
+        "path"
+      ],
       "tint": "lx",
       "url": "https://github.com/itslanmi/battleships-mutliplayer-game",
       "repo": "battleships-mutliplayer-game"
@@ -47,8 +117,19 @@
       "name": "Budva Diving",
       "line": "A website for a diving business in Budva.",
       "status": "TypeScript",
-      "chips": [["TypeScript", "lx"], ["Website", "bd"]],
-      "fact": ["path"],
+      "chips": [
+        [
+          "TypeScript",
+          "lx"
+        ],
+        [
+          "Website",
+          "bd"
+        ]
+      ],
+      "fact": [
+        "path"
+      ],
       "tint": "bd",
       "url": "https://github.com/itslanmi/budva-diving-website",
       "repo": "budva-diving-website"
@@ -58,8 +139,19 @@
       "name": "WithdrawWise",
       "line": "An Android app written in Kotlin.",
       "status": "Kotlin",
-      "chips": [["Kotlin", "x"], ["Android", "li"]],
-      "fact": ["path"],
+      "chips": [
+        [
+          "Kotlin",
+          "x"
+        ],
+        [
+          "Android",
+          "li"
+        ]
+      ],
+      "fact": [
+        "path"
+      ],
       "tint": "x",
       "url": "https://github.com/itslanmi/withdrawwise-android-app",
       "repo": "withdrawwise-android-app"

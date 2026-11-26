@@ -1,7 +1,10 @@
 <a href="https://github.com/itslanmi"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hero-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Milan. Software developer with a keen focus on AI solutions."></picture></a>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/itslanmi/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-li-dark.svg"><img src="assets/badge-li-light.svg" height="44" alt="LinkedIn"></picture></a>
+<a href="https://www.linkedin.com/in/itslanmi/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-li-dark.svg"><img src="assets/badge-li-light.svg" height="44" alt="LinkedIn in/itslanmi"></picture></a>
+<a href="https://x.com/itslanmi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-x-dark.svg"><img src="assets/badge-x-light.svg" height="44" alt="X @itslanmi"></picture></a>
+<a href="https://www.youtube.com/@itslanmi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-yt-dark.svg"><img src="assets/badge-yt-light.svg" height="44" alt="YouTube @itslanmi"></picture></a>
+<a href="https://www.instagram.com/itslanmi/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-ig-dark.svg"><img src="assets/badge-ig-light.svg" height="44" alt="Instagram @itslanmi"></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/github-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="On GitHub: 614 contributions in the last year, a 1-day current streak, since 25 Nov, longest streak 6 days, 1,059 contributions since 2021, 5 public repos, 184 active days in the last year, 13 contributions on the busiest day."></picture>

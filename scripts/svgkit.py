@@ -135,6 +135,12 @@ class Svg:
             self.add(f'<rect x="{x + 1}" y="{y + 1}" width="{w - 2}" height="{h - 2}" rx="1" fill="url(#{pid})"/>')
         if stroke and w > 200 and h > 100:
             ln, m = self.col("line"), 7
+            gx = "".join(f"M{x + k} {y + m}V{y + h - m}" for k in range(80, int(w) - m, 80))
+            gy = "".join(f"M{x + m} {y + k}H{x + w - m}" for k in range(80, int(h) - m, 80))
+            self.add(f'<path d="{gx}{gy}" stroke="{ln}" stroke-width="0.6" opacity="0.14"/>')
+            ticks = "".join(f"M{x + k} {y + m}v4M{x + k} {y + h - m}v-4" for k in range(20, int(w) - m, 20))
+            ticks += "".join(f"M{x + m} {y + k}h4M{x + w - m} {y + k}h-4" for k in range(20, int(h) - m, 20))
+            self.add(f'<path d="{ticks}" stroke="{ln}" stroke-width="0.8" opacity="0.45"/>')
             self.add(f'<rect x="{x + m}" y="{y + m}" width="{w - 2 * m}" height="{h - 2 * m}" fill="none" stroke="{ln}" stroke-width="0.8" opacity="0.55"/>')
             for cx, cy in ((x + m, y + m), (x + w - m, y + m), (x + m, y + h - m), (x + w - m, y + h - m)):
                 self.add(f'<path d="M{cx - 5} {cy}H{cx + 5}M{cx} {cy - 5}V{cy + 5}" stroke="{ln}" stroke-width="1" opacity="0.8"/>')
