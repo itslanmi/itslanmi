@@ -1,0 +1,68 @@
+{
+  "_about": "Hand-kept facts for the profile. Numbers that change by themselves (contributions, streaks, repos) are fetched by scripts/fetch.py and never typed here. Everything below comes from the owner's README or the repos' GitHub pages.",
+  "user": "itslanmi",
+  "name": "Milan",
+  "handle": "milan",
+  "role": "software developer",
+  "created": {
+    "value": "2021-10-26",
+    "source": "GitHub API users/itslanmi, created_at (the account never changes it)",
+    "as_of": "2026-11-27"
+  },
+  "tagline": {
+    "value": "Software developer with a keen focus on AI solutions.",
+    "source": "the owner's profile README ('a passionate Software Developer with a keen focus on AI solutions')",
+    "as_of": "2026-11-27"
+  },
+  "tags": [["AI solutions", "lx"], ["machine learning", "x"], ["neural networks", "bd"], ["Python", "li"]],
+  "whoami_line": "4 years of building AI solutions: machine learning, deep learning, neural networks.",
+  "now": [
+    "Learning: neural networks",
+    "Building AI software that solves real-world problems",
+    "Goal: automate processes and raise efficiency"
+  ],
+  "now_source": "the owner's profile README, 'What I'm Working On'",
+  "links": {
+    "source": "the owner's own profiles. An empty url hides that badge: fill x and youtube in, then rebuild.",
+    "linkedin": {"label": "LinkedIn", "handle": "", "url": "https://www.linkedin.com/in/itslanmi/"},
+    "x": {"label": "X", "handle": "", "url": ""},
+    "youtube": {"label": "YouTube", "handle": "", "url": ""}
+  },
+  "badges": [["linkedin", "li", "lx"], ["x", "x", "x"], ["youtube", "yt", "yt"]],
+  "apps_source": "the owner's public repos on github.com/itslanmi, read 27 Nov 2026. Descriptions of the last two are written from the repo name and language: the owner should confirm them.",
+  "apps": [
+    {
+      "id": "battleships",
+      "name": "Battleships",
+      "line": "The classic Battleships board game, with multiplayer.",
+      "status": "Java",
+      "chips": [["Java", "lx"], ["LibGDX", "x"], ["Multiplayer", "bd"]],
+      "fact": ["path"],
+      "tint": "lx",
+      "url": "https://github.com/itslanmi/battleships-mutliplayer-game",
+      "repo": "battleships-mutliplayer-game"
+    },
+    {
+      "id": "budva-diving",
+      "name": "Budva Diving",
+      "line": "A website for a diving business in Budva.",
+      "status": "TypeScript",
+      "chips": [["TypeScript", "lx"], ["Website", "bd"]],
+      "fact": ["path"],
+      "tint": "bd",
+      "url": "https://github.com/itslanmi/budva-diving-website",
+      "repo": "budva-diving-website"
+    },
+    {
+      "id": "withdrawwise",
+      "name": "WithdrawWise",
+      "line": "An Android app written in Kotlin.",
+      "status": "Kotlin",
+      "chips": [["Kotlin", "x"], ["Android", "li"]],
+      "fact": ["path"],
+      "tint": "x",
+      "url": "https://github.com/itslanmi/withdrawwise-android-app",
+      "repo": "withdrawwise-android-app"
+    }
+  ]
+}

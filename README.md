@@ -1,45 +1,65 @@
-### 👋 Hi there, I'm Milan (@Laanmi)
+<a href="https://github.com/itslanmi"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hero-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Milan. Software developer with a keen focus on AI solutions."></picture></a>
 
-Welcome to my GitHub profile! I'm a passionate Software Developer with a keen focus on AI solutions. 🤖
+<p align="center">
+<a href="https://www.linkedin.com/in/itslanmi/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-li-dark.svg"><img src="assets/badge-li-light.svg" height="44" alt="LinkedIn"></picture></a>
+</p>
 
----
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/github-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="On GitHub: 614 contributions in the last year, a 1-day current streak, since 25 Nov, longest streak 6 days, 1,059 contributions since 2021, 5 public repos, 184 active days in the last year, 13 contributions on the busiest day."></picture>
 
-### About Me
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-6m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-6m-dark.svg"><img src="assets/graph-6m-light.svg" width="100%" alt="313 contributions in the last 6 months"></picture>
 
-I'm on a mission to harness the transformative power of Artificial Intelligence to drive innovation and make businesses future-ready. 💡 With 4 years of experience, I have the privilege of crafting cutting-edge AI solutions that streamline operations, boost productivity, and redefine customer experiences. 
+<details><summary>Last 12 months: 614 contributions</summary>
 
-From machine learning algorithms to neural networks, I thrive on turning complex challenges into elegant, data-driven solutions. My journey in this ever-evolving field has been a fascinating exploration, and I'm here to connect, collaborate, and contribute to the AI-driven future.
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-12m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-12m-dark.svg"><img src="assets/graph-12m-light.svg" width="100%" alt="614 contributions in the last 12 months"></picture>
 
----
+</details>
 
-### What I'm Working On
+<details><summary>2026: 581 contributions</summary>
 
-- 🌱 **Learning:** Currently expanding my knowledge in neural networks (NN).
-- 💼 **Projects:** Developing AI software to solve real-world problems and improve business processes.
-- 🚀 **Goals:** Innovating with AI to automate processes and enhance efficiency.
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2026-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2026-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2026-dark.svg"><img src="assets/graph-2026-light.svg" width="100%" alt="581 contributions in 2026"></picture>
 
----
+</details>
 
-### My Skills
+<details><summary>2025: 289 contributions</summary>
 
-- **Languages & Tools:** Python, TensorFlow, Keras, PyTorch, scikit-learn, NumPy, Pandas
-- **Specialties:** Machine Learning, Deep Learning, Neural Networks, Data Analysis, AI-driven Solutions
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2025-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2025-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2025-dark.svg"><img src="assets/graph-2025-light.svg" width="100%" alt="289 contributions in 2025"></picture>
 
----
+</details>
 
-### Let's Connect
+<details><summary>2024: 163 contributions</summary>
 
-When I'm not coding, you'll find me skiing on the Alps. I’m always eager to connect with like-minded individuals and explore new opportunities. Let’s embark on this exciting AI adventure together!
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2024-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2024-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2024-dark.svg"><img src="assets/graph-2024-light.svg" width="100%" alt="163 contributions in 2024"></picture>
 
-- [LinkedIn](https://www.linkedin.com/in/itslanmi/)
-- [Email](mailto:milan.momcilovic03@gmail.com)
+</details>
 
----
+<details><summary>2023: 16 contributions</summary>
 
-### Get Involved
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2023-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2023-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2023-dark.svg"><img src="assets/graph-2023-light.svg" width="100%" alt="16 contributions in 2023"></picture>
 
-Feel free to check out my repositories and contribute. I'm always open to feedback, collaboration, and new ideas. Let's bring your ideas to life, automate your processes, and stay ahead of the technology curve.
+</details>
 
----
+<details><summary>2022: 6 contributions</summary>
 
-Thank you for visiting my profile! 🙌
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2022-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2022-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2022-dark.svg"><img src="assets/graph-2022-light.svg" width="100%" alt="6 contributions in 2022"></picture>
+
+</details>
+
+<details><summary>2021: 4 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2021-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2021-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2021-dark.svg"><img src="assets/graph-2021-light.svg" width="100%" alt="4 contributions in 2021"></picture>
+
+</details>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/line-30d-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/line-30d-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line-30d-dark.svg"><img src="assets/line-30d-light.svg" width="100%" alt="39 contributions in the last 30 days"></picture>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/whoami-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/whoami-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg"><img src="assets/whoami-light.svg" width="100%" alt="whoami: milan, software developer. 4 years of building AI solutions: machine learning, deep learning, neural networks. Now: Learning: neural networks. Building AI software that solves real-world problems. Goal: automate processes and raise efficiency."></picture>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/label-ship-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/label-ship-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/label-ship-dark.svg"><img src="assets/label-ship-light.svg" width="100%" alt="What I ship"></picture>
+
+<p align="center">
+<a href="https://github.com/itslanmi/battleships-mutliplayer-game"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/app-battleships-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/app-battleships-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/app-battleships-dark.svg"><img src="assets/app-battleships-light.svg" width="49%" alt="Battleships: The classic Battleships board game, with multiplayer. Java, itslanmi/battleships-mutliplayer-game."></picture></a>
+<a href="https://github.com/itslanmi/budva-diving-website"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/app-budva-diving-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/app-budva-diving-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/app-budva-diving-dark.svg"><img src="assets/app-budva-diving-light.svg" width="49%" alt="Budva Diving: A website for a diving business in Budva. Typescript, itslanmi/budva-diving-website."></picture></a>
+<a href="https://github.com/itslanmi/withdrawwise-android-app"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/app-withdrawwise-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/app-withdrawwise-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/app-withdrawwise-dark.svg"><img src="assets/app-withdrawwise-light.svg" width="49%" alt="WithdrawWise: An Android app written in Kotlin. Kotlin, itslanmi/withdrawwise-android-app."></picture></a>
+</p>
+
+<p align="center"><sub>Drawn as a blueprint · numbers redrawn every night by a GitHub Action · <a href="https://github.com/itslanmi">github.com/itslanmi</a></sub></p>
