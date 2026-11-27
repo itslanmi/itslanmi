@@ -21,7 +21,7 @@ def hero_phone(t, data, P):
         cx += w + 12
     s = Svg(440, int(cy + 32 + 28), t, hero_label(P, data))
     s.board()
-    s.mark(26, 30, 76, P["name"][:1])
+    s.mark(26, 30, 76, None)
     name_line(s, 120, 84, 34, P["name"])
     ly = 134
     for line in tag_lines:

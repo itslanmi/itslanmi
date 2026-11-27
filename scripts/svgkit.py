@@ -175,7 +175,20 @@ class Svg:
         for ax, ay, bx, by in ((x + size / 2, y, x + size / 2, y + t), (x + size / 2, y + size - t, x + size / 2, y + size),
                                (x, y + size / 2, x + t, y + size / 2), (x + size - t, y + size / 2, x + size, y + size / 2)):
             self.add(f'<path d="M{ax:.1f} {ay:.1f}L{bx:.1f} {by:.1f}" stroke="{ln}" stroke-width="2"/>')
-        self.text(x + size / 2, y + size * 0.69, letter, "f700", int(size * 0.56), "text", "middle")
+        if letter:
+            self.text(x + size / 2, y + size * 0.69, letter, "f700", int(size * 0.56), "text", "middle")
+            return
+        # a top-view aircraft drawn as a technical outline: centre line, body, wings, tail, wing-span dimension
+        k, ox, oy = size / 100, x, y
+        sw = max(1.2, 1.6 * k)
+        body = ("M50 10C54 16 55 26 55 36V72L52 88H48L45 72V36C45 26 46 16 50 10Z"
+                "M55 40L90 58V63L55 55ZM45 40L10 58V63L45 55ZM54 78L68 87V90L53 86ZM46 78L32 87V90L47 86Z")
+        tint = self.col("lx")
+        self.add(f'<g transform="translate({ox:.1f} {oy:.1f}) scale({k:.3f})">'
+                 f'<path d="M50 3V97" stroke="{ln}" stroke-width="0.8" stroke-dasharray="6 3 1 3" opacity="0.7"/>'
+                 f'<path d="{body}" fill="{tint}" stroke="{ln}" stroke-width="{sw / k:.2f}" stroke-linejoin="miter"/>'
+                 f'<path d="M10 70H90M10 66V74M90 66V74" stroke="{ln}" stroke-width="0.9" opacity="0.8"/>'
+                 f'<circle cx="50" cy="30" r="3" fill="none" stroke="{ln}" stroke-width="1"/></g>')
 
     def image(self, x, y, w, h, href, r=0, stroke=True, pixel=False):
         cid = self.uid("clip")

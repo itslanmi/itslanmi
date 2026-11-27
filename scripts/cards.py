@@ -31,10 +31,10 @@ def fit_size(text, font, size, maxw, floor):
 
 # ---------------------------------------------------------------- shared pieces
 def sticker_link(s, x, y, w, h, size, label):
-    """The one emphasised tag: solid ink with the profile address in paper colour."""
+    """The one emphasised tag, in the sheet's single warm annotation colour."""
     s.rect(x + 4, y + 4, w, h, "line", 2)
-    s.rect(x, y, w, h, "pop", 2, "line", 2)
-    s.text(x + w / 2, y + h / 2 + size * 0.36, label, "f600", size, "on-pop", "middle")
+    s.rect(x, y, w, h, "hot", 2, "line", 2)
+    s.text(x + w / 2, y + h / 2 + size * 0.36, label, "f600", size, "on-hot", "middle")
 
 
 def name_line(s, x, base, size, name):
@@ -54,7 +54,7 @@ def hero_label(P, data):
 def hero(t, data, P):
     s = Svg(880, 244, t, hero_label(P, data))
     s.board()
-    s.mark(42, 44, 104, P["name"][:1])
+    s.mark(42, 44, 104, None)
     x0 = 176
     name_line(s, x0, 104, 52, P["name"])
     tag = P["tagline"]["value"]
@@ -62,7 +62,7 @@ def hero(t, data, P):
     cx = x0
     for lab, fill in P["tags"]:
         cx += s.chip(cx, 172, lab, fill, "f600", 14, 32, 13, 1.5, 2, 3) + 14
-    label = f"github.com/{P['user']}"
+    label = P["site"]["label"]
     w = text_width(label, "f600", 17) + 28
     sticker_link(s, 880 - 44 - w, 40, w, 40, 17, label)
     return s

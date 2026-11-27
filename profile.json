@@ -156,5 +156,9 @@
       "url": "https://github.com/itslanmi/withdrawwise-android-app",
       "repo": "withdrawwise-android-app"
     }
-  ]
+  ],
+  "site": {
+    "label": "agencyplima.com",
+    "url": "https://agencyplima.com"
+  }
 }

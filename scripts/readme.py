@@ -35,7 +35,7 @@ def link(url, inner):
 def render(data, P):
     L = P["links"]
     gh = f"https://github.com/{P['user']}"
-    out = [link(gh, picture("hero", "100%", hero_label(P, data), "hero" in PHONE)), ""]
+    out = [link(P["site"]["url"], picture("hero", "100%", hero_label(P, data), "hero" in PHONE)), ""]
     badges = []
     for key, name, _ in P["badges"]:
         if L[key]["url"]:
