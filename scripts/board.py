@@ -62,27 +62,40 @@ def sticker(s, x, y, w, h, fill, rot):
     s.rect(x, y, w, h, fill, 2, "line", 2)
 
 
-# Simple 24 x 24 icons: (path, closed). Closed shapes get the token fill, all get the ink outline.
+# Blueprint icons on a 24 x 24 grid, drawn as outlines only. Each path is (d, role): "m" the main ink line,
+# "a" the orange detail line, "c" a dashed construction line. icon() adds corner brackets like a drawing callout.
 ICONS = {
-    "calendar": [("M5 5H19A2 2 0 0 1 21 7V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V7A2 2 0 0 1 5 5Z", True),
-                 ("M3 10H21", False), ("M8 3V7", False), ("M16 3V7", False)],
-    "flame": [("M12 2.5C12.5 7 18 9 18 14.5A6 6 0 0 1 6 14.5C6 11.5 8 10 9 8C10 10 11 10.5 12 9.5C12.5 7 12 4.5 12 2.5Z", True)],
-    "trophy": [("M7 4H17V10A5 5 0 0 1 7 10Z", True), ("M7 6H4V8A3 3 0 0 0 7 11", False),
-               ("M17 6H20V8A3 3 0 0 1 17 11", False), ("M12 15V19", False), ("M8 20.5H16", False)],
-    "chart": [("M4 20V12H8V20Z", True), ("M10 20V5H14V20Z", True), ("M16 20V9H20V20Z", True)],
-    "folder": [("M3 7A2 2 0 0 1 5 5H9L11 7.5H19A2 2 0 0 1 21 9.5V18A2 2 0 0 1 19 20H5A2 2 0 0 1 3 18Z", True)],
-    "star": [("M12 3L14.7 8.6L20.8 9.5L16.4 13.8L17.4 19.9L12 17L6.6 19.9L7.6 13.8L3.2 9.5L9.3 8.6Z", True)],
-    "download": [("M10 3H14V9H18L12 16L6 9H10Z", True), ("M4 18.5H20V21H4Z", True)],
+    "calendar": [("M3.5 5.5H20.5V20.5H3.5Z", "m"), ("M3.5 10H20.5", "m"), ("M8 3V7.5M16 3V7.5", "m"),
+                 ("M7.5 14H10M14 14H16.5M7.5 17.5H10", "a"), ("M12 2V22", "c")],
+    "flame": [("M12 2.5C12.5 7 18 9 18 14.5A6 6 0 0 1 6 14.5C6 11.5 8 10 9 8C10 10 11 10.5 12 9.5C12.5 7 12 4.5 12 2.5Z", "m"),
+              ("M12 14C13.6 15.4 14 16.8 12 19C10 16.8 10.4 15.4 12 14Z", "a"), ("M12 1V23", "c")],
+    "trophy": [("M7 4H17V10A5 5 0 0 1 7 10Z", "m"), ("M7 6H4V8A3 3 0 0 0 7 11M17 6H20V8A3 3 0 0 1 17 11", "m"),
+               ("M12 15V19M8 20.5H16", "m"), ("M10 7.5H14", "a"), ("M12 1V23", "c")],
+    "chart": [("M4 20V12H8V20M10 20V5H14V20M16 20V9H20V20", "m"), ("M2 20.5H22", "a"), ("M2 5H22", "c")],
+    "folder": [("M3 7A2 2 0 0 1 5 5H9L11 7.5H19A2 2 0 0 1 21 9.5V18A2 2 0 0 1 19 20H5A2 2 0 0 1 3 18Z", "m"),
+               ("M3 11H21", "a"), ("M12 2V22", "c")],
+    "star": [("M12 3L14.7 8.6L20.8 9.5L16.4 13.8L17.4 19.9L12 17L6.6 19.9L7.6 13.8L3.2 9.5L9.3 8.6Z", "m"),
+             ("M10.5 12H13.5M12 10.5V13.5", "a"), ("M12 1V23M1 12H23", "c")],
+    "pulse": [("M2 12H7L9.5 5L13 19L15.5 12H22", "m"), ("M2 12H22", "c"), ("M9.5 3V21M13 3V21", "a")],
 }
-ICON_OF = ["calendar", "flame", "trophy", "chart", "folder", "calendar", "star"]
+ICON_OF = ["calendar", "flame", "trophy", "chart", "folder", "pulse", "star"]
 
 
-def icon(s, kind, x, y, size, fill="pop"):
-    """A sticker-style icon: ink outline from the tokens, one token fill, drawn from inline paths."""
+def icon(s, kind, x, y, size, fill=None):
+    """A blueprint icon: thin ink outline, an orange detail line, dashed construction lines and corner brackets."""
     k = size / 24
-    parts = "".join(f'<path d="{d}" fill="{s.col(fill) if closed else "none"}"/>' for d, closed in ICONS[kind])
-    s.add(f'<g transform="translate({x:.1f} {y:.1f}) scale({k:.3f})" stroke="{s.col("line")}" stroke-width="{1.9 / k:.2f}" '
-          f'stroke-linecap="square" stroke-linejoin="miter">{parts}</g>')
+    ln, hot = s.col("line"), s.col("hot")
+    st = {"m": f'stroke="{ln}" stroke-width="{1.7 / k:.2f}"',
+          "a": f'stroke="{hot}" stroke-width="{1.9 / k:.2f}"',
+          "c": f'stroke="{ln}" stroke-width="{0.9 / k:.2f}" stroke-dasharray="{3 / k:.1f} {2 / k:.1f}" opacity="0.55"'}
+    order = {"c": 0, "m": 1, "a": 2}
+    parts = "".join(f'<path d="{d}" fill="none" {st[r]}/>' for d, r in sorted(ICONS[kind], key=lambda p: order[p[1]]))
+    s.add(f'<g transform="translate({x:.1f} {y:.1f}) scale({k:.3f})" stroke-linecap="square" stroke-linejoin="miter">{parts}</g>')
+    p, q = 3.5, 5       # corner brackets around the glyph
+    x0, y0, x1, y1 = x - p, y - p, x + size + p, y + size + p
+    br = (f"M{x0:.1f} {y0 + q:.1f}V{y0:.1f}H{x0 + q:.1f}M{x1 - q:.1f} {y0:.1f}H{x1:.1f}V{y0 + q:.1f}"
+          f"M{x1:.1f} {y1 - q:.1f}V{y1:.1f}H{x1 - q:.1f}M{x0 + q:.1f} {y1:.1f}H{x0:.1f}V{y1 - q:.1f}")
+    s.add(f'<path d="{br}" fill="none" stroke="{ln}" stroke-width="1" opacity="0.7"/>')
 
 
 def github_board(t, data):
