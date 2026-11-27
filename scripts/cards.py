@@ -42,7 +42,7 @@ def name_line(s, x, base, size, name):
     lead = "Hi, I'm "
     w1 = text_width(lead, "f700", size)
     wz = text_width(name, "f700", size)
-    s.rect(x + w1 - size * 0.12, base - size * 0.86, wz + size * 0.24, size * 1.1, "yt", 2, "line", 1.5)
+    s.rect(x + w1 - size * 0.12, base - size * 0.86, wz + size * 0.24, size * 1.1, "yt", 2, "hot", 2)
     s.text(x, base, lead + name, "f700", size)
 
 
@@ -237,7 +237,7 @@ def app(t, a, data, P, index=1):
     # a dimension line above the fact row, like the size callouts of a drawing
     ln = s.col("line")
     s.add(f'<path d="M{x + 20} {y + 228}H{x + w - 20}M{x + 20} {y + 224}V{y + 232}M{x + w - 20} {y + 224}V{y + 232}" '
-          f'stroke="{ln}" stroke-width="1" opacity="0.6"/>')
+          f'stroke="{s.col("hot")}" stroke-width="1.2" opacity="0.85"/>')
     text = "  ·  ".join(parts)
     while len(parts) > 1 and text_width(text, "m400", 14) > w - 40:
         parts = parts[:-1]

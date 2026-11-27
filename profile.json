@@ -17,19 +17,19 @@
   "tags": [
     [
       "AI solutions",
-      "lx"
+      "yt"
     ],
     [
       "machine learning",
-      "x"
+      "lx"
     ],
     [
       "neural networks",
-      "bd"
+      "li"
     ],
     [
       "Python",
-      "li"
+      "rd"
     ]
   ],
   "whoami_line": "4 years of building AI solutions: machine learning, deep learning, neural networks.",
@@ -81,7 +81,7 @@
     [
       "instagram",
       "ig",
-      "bd"
+      "rd"
     ]
   ],
   "apps_source": "the owner's public repos on github.com/itslanmi, read 27 Nov 2026. Descriptions of the last two are written from the repo name and language: the owner should confirm them.",
@@ -98,17 +98,17 @@
         ],
         [
           "LibGDX",
-          "x"
+          "li"
         ],
         [
           "Multiplayer",
-          "bd"
+          "rd"
         ]
       ],
       "fact": [
         "path"
       ],
-      "tint": "lx",
+      "tint": "yt",
       "url": "https://github.com/itslanmi/battleships-mutliplayer-game",
       "repo": "battleships-mutliplayer-game"
     },
@@ -124,13 +124,13 @@
         ],
         [
           "Website",
-          "bd"
+          "li"
         ]
       ],
       "fact": [
         "path"
       ],
-      "tint": "bd",
+      "tint": "li",
       "url": "https://github.com/itslanmi/budva-diving-website",
       "repo": "budva-diving-website"
     },
@@ -142,7 +142,7 @@
       "chips": [
         [
           "Kotlin",
-          "x"
+          "lx"
         ],
         [
           "Android",
@@ -152,7 +152,7 @@
       "fact": [
         "path"
       ],
-      "tint": "x",
+      "tint": "rd",
       "url": "https://github.com/itslanmi/withdrawwise-android-app",
       "repo": "withdrawwise-android-app"
     }

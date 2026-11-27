@@ -143,7 +143,7 @@ class Svg:
             self.add(f'<path d="{ticks}" stroke="{ln}" stroke-width="0.8" opacity="0.45"/>')
             self.add(f'<rect x="{x + m}" y="{y + m}" width="{w - 2 * m}" height="{h - 2 * m}" fill="none" stroke="{ln}" stroke-width="0.8" opacity="0.55"/>')
             for cx, cy in ((x + m, y + m), (x + w - m, y + m), (x + m, y + h - m), (x + w - m, y + h - m)):
-                self.add(f'<path d="M{cx - 5} {cy}H{cx + 5}M{cx} {cy - 5}V{cy + 5}" stroke="{ln}" stroke-width="1" opacity="0.8"/>')
+                self.add(f'<path d="M{cx - 6} {cy}H{cx + 6}M{cx} {cy - 6}V{cy + 6}" stroke="{self.col("hot")}" stroke-width="1.4"/>')
 
     def card(self, x, y, w, h, fill="card", r=2, shadow=4, sw=2, rot=0, dashed=False, extra=""):
         g = f'<g transform="rotate({rot} {x + w / 2:.1f} {y + h / 2:.1f})">' if rot else "<g>"
@@ -187,8 +187,8 @@ class Svg:
         self.add(f'<g transform="translate({ox:.1f} {oy:.1f}) scale({k:.3f})">'
                  f'<path d="M50 3V97" stroke="{ln}" stroke-width="0.8" stroke-dasharray="6 3 1 3" opacity="0.7"/>'
                  f'<path d="{body}" fill="{tint}" stroke="{ln}" stroke-width="{sw / k:.2f}" stroke-linejoin="miter"/>'
-                 f'<path d="M10 70H90M10 66V74M90 66V74" stroke="{ln}" stroke-width="0.9" opacity="0.8"/>'
-                 f'<circle cx="50" cy="30" r="3" fill="none" stroke="{ln}" stroke-width="1"/></g>')
+                 f'<path d="M10 70H90M10 66V74M90 66V74" stroke="{self.col("hot")}" stroke-width="1.2"/>'
+                 f'<circle cx="50" cy="30" r="3.2" fill="{self.col("hot")}" stroke="{ln}" stroke-width="0.8"/></g>')
 
     def image(self, x, y, w, h, href, r=0, stroke=True, pixel=False):
         cid = self.uid("clip")
